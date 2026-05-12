@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-brand: #f59e0b; /* Amber 500 */
+  --color-brand-muted: rgba(245, 158, 11, 0.1);
+  --color-brand-hover: #d97706; /* Amber 600 */
+  --color-accent: #ff6b35;
+  --color-surface-bg: #0a0a0b;
+  --color-surface-card: #0f0f12;
+  --color-surface-sidebar: #0f0f12;
+  --color-surface-muted: #2a2a2c;
+  
+  --color-text-primary: #e0e0e0;
+  --color-text-secondary: #a0a0a5;
+  --color-text-muted: #606065;
+}
+
+@layer base {
+  body {
+    @apply bg-surface-bg text-text-primary font-sans antialiased;
+    background-image: radial-gradient(at top, #161618 0%, #0a0a0b 100%);
+    background-attachment: fixed;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif italic tracking-wide text-white;
+  }
+}
+
+.glow-brand {
+  text-shadow: 0 0 10px rgba(245, 158, 11, 0.3);
+}
+
+.glass {
+  @apply bg-white/[0.03] backdrop-blur-md border border-white/10;
+}
+
